@@ -1,0 +1,21 @@
+# Sample local intake.yaml structure generated during Stage 1 (Learn)
+# Note: Passwords and account credentials are NEVER stored in this file.
+
+brand:
+  name: "Example SaaS"
+  domain: "https://example.com"
+  category: "B2B Workflow Automation"
+  target_locations: ["United States", "United Kingdom"]
+
+competitors:
+  - "competitor-one.com"
+  - "competitor-two.com"
+
+guardrails:
+  allow_paid_placements: false
+  require_human_approval_before_email: true
+  banned_words: ["guaranteed #1", "cheap", "best in the world"]
+  anchor_mix:
+    branded: 70
+    bare_url: 20
+    descriptive: 10
