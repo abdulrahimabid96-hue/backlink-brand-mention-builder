@@ -11,9 +11,8 @@ Most AI SEO tools stop at scraping prospect lists or generating generic email te
 
 ## Quick Links
 
-- **Single-User Access ($10 one-time on Agensi.io):** [Install via Agensi Marketplace & MCP](https://www.agensi.io/skills/backlink-brand-mention-builder-white-hat-seo-geo)
+- **Install the Skill ($10 on Agensi.io):** [Get Backlink & Brand Mention Builder via Agensi Marketplace & MCP](https://www.agensi.io/skills/backlink-brand-mention-builder-white-hat-seo-geo)
 - **3-Minute Product Walkthrough:** [Watch the Loom Video Demo](https://www.loom.com/share/82149ec3e74a474d8ce423c5c7857d87)
-- **Agency Perpetual License ($1,000 one-time for raw 8-file `.zip`):** [Message on LinkedIn](https://www.linkedin.com/in/abdulrahimabid/) for unlimited internal team & multi-client deployment.
 
 ---
 
